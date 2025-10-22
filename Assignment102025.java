@@ -5,6 +5,9 @@ public class Assignment102025 {
       System.out.println("* ^   *");
       System.out.println("* \\___/ *");
       System.out.println(" ******* ");
+      System.out.println(" ******* ");
+
+      
     
    
    }
